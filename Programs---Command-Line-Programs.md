@@ -1,14 +1,6 @@
-==============================================================================
-
-==============================================================================
-
- ===============
-
- ===============
-
 
 ========================================================================================
-                                      SOURCES & IDEAS
+                                     ##  SOURCES & IDEAS
 ========================================================================================
 
 Arch Wiki List of Linux Programs
@@ -30,109 +22,109 @@ Aptly - Debian Package Utility
 
 eCryptFS - http://xmodulo.com/encrypt-files-directories-ecryptfs-linux.html
 
-GNU/Linux Command-Line Tools Summary
+GNU/Linux Command-Line Tools Summary  
 http://linux.about.com/od/lts_guide/a/gdelts_idx.htm
 
-Xmodolo posts tagged with 'CLI'
+Xmodolo posts tagged with 'CLI'  
 http://xmodulo.com/tag/cli/page/4
 
-Better Alternatives to Basic Command-Line Utilities
+Better Alternatives to Basic Command-Line Utilities  
 http://xmodulo.com/better-alternatives-basic-command-line-utilities.html
 
-Wikipedia: List of PDF Software
+Wikipedia: List of PDF Software  
 https://en.wikipedia.org/wiki/List_of_PDF_software
 
-Wikipedia: Category - Unix Shells
+Wikipedia: Category - Unix Shells  
 http://en.wikipedia.org/wiki/Category:Unix_shells
 
-AlternativeTo.net 'Command-Line-Interface' tag
+AlternativeTo.net 'Command-Line-Interface' tag  
 http://alternativeto.net/tag/command-line-interface/
 
-Web Upd8 - Posts tagged with 'CLI'
+Web Upd8 - Posts tagged with 'CLI'  
 http://www.webupd8.org/search/label/cli?&max-results=8
 
 Search Software Manager for: curses, ncurses, cli, command line, command-line, interface
 shell, bash, 
 
-Wikipedia: Software that uses Ncurses
+Wikipedia: Software that uses Ncurses  
 http://en.wikipedia.org/wiki/Category:Software_that_uses_ncurses
 
-Wikipedia: Category - Command-line Software
+Wikipedia: Category - Command-line Software  
 http://en.wikipedia.org/wiki/Category:Command-line_software
 
-Arch Wiki's list of Linux Audio Players:
+Arch Wiki's list of Linux Audio Players:  
 https://wiki.archlinux.org/index.php/List_of_applications/Multimedia#Audio_players
 
-Arch Wiki - Lists of Applications
+Arch Wiki - Lists of Applications  
 https://wiki.archlinux.org/index.php/Special:Search/List_of_applications/
 
-Cool, but obscure Unix tools
+Cool, but obscure Unix tools  
 http://kkovacs.eu/cool-but-obscure-unix-tools
 
-Marc Lehmann's Improved Root-Tail
+Marc Lehmann's Improved Root-Tail  
 http://oldhome.schmorp.de/marc/root-tail.html
 
-Configuring Xterm
+Configuring Xterm  
 https://unix4lyfe.org/xterm/ https://unix4lyfe.org/xterm/
 
-Google Search: Basic Linux Command Line Tools
+Google Search: Basic Linux Command Line Tools  
 https://www.google.com/search?biw=1280&bih=861&q=basic+linux+command+line+tools
 
-Favorite Minimalist File Managers
+Favorite Minimalist File Managers  
 http://linux.sys-con.com/node/32776
 
-Forum Thread about Text-to-Speech (Several CLI options mentioned)
+Forum Thread about Text-to-Speech (Several CLI options mentioned)  
 http://ubuntuforums.org/showthread.php?t=2111436
 
 Forum Thread about Text-to-Speech (Part 2 - More focused on GUI but might yield some 
-info about CLI options)
+info about CLI options)  
 http://ubuntuforums.org/showthread.php?t=2173822&p=12785866#post12785866
 
-Access Popular Search Engines from CLI (AWESOME-LOOKING ARTICLE)
+Access Popular Search Engines from CLI (AWESOME-LOOKING ARTICLE)  
 http://xmodulo.com/access-popular-search-engines-command-line-linux.html
 
-Working with PDFs using command-line tools:
+Working with PDFs using command-line tools:  
 http://williamjturkel.net/2013/08/24/working-with-pdfs-using-command-line-tools-in-linux/
 
-Make simple gui scripts with Zenity:
+Make simple gui scripts with Zenity:  
 http://www.howtogeek.com/107537/how-to-make-simple-graphical-shell-scripts-with-zenity-on-linux/
 
-Newt Wiki (Similar to Zenity:
+Newt Wiki (Similar to Zenity:  
 http://en.wikipedia.org/wiki/Newt_%28programming_library%29
 
-Dialog Wiki (Similar to Zenity: 
+Dialog Wiki (Similar to Zenity:  
 http://en.wikipedia.org/wiki/Dialog_%28software%29
 
-Google Search: man page pdf troff
+Google Search: man page pdf troff  
 https://www.google.com/search?q=man+page+pdf+troff&hl=en
 
-List of GNU Packages:
+List of GNU Packages:  
 http://en.wikipedia.org/wiki/List_of_GNU_packages
 
-List of Network Monitoring Tools with CLI
+List of Network Monitoring Tools with CLI  
 http://xmodulo.com/useful-command-line-network-monitors-linux.html
 
 
 ========================================================================================
-                                  PROGRAMS TO RESEARCH/ADD
+                                 ##  PROGRAMS TO RESEARCH/ADD
 ========================================================================================
 
-ExifTool - Exif tool for images/pdf files
-dtach
-screen
-dict
-wkhtmltopdf
-abook
-addressbook (Emacs)
-atool (aka Archive Manager)
-pinfo - An alternative to 'man'
-htop - An alternative to 'top'
-ncmpcpp - Curses-based music player
-root-tail
-aspell - Command-line spell checker - http://www.aspell.net
-mailx
-apt-fast (Speeds up apt-get downloads. Uses Aria2 or Axel as download accelerators.)
-Axel - Multi-thread downloader
+ExifTool - Exif tool for images/pdf files  
+dtach  
+screen  
+dict  
+wkhtmltopdf  
+abook  
+addressbook (Emacs)  
+atool (aka Archive Manager)  
+pinfo - An alternative to 'man'  
+htop - An alternative to 'top'  
+ncmpcpp - Curses-based music player  
+root-tail  
+aspell - Command-line spell checker - http://www.aspell.net  
+mailx  
+apt-fast (Speeds up apt-get downloads. Uses Aria2 or Axel as download accelerators.)  
+Axel - Multi-thread downloader  
 Aria2 - Multi-thread downloader
 Facy - https://github.com/huydx/facy (Command-line interface tto display facebook streams)
 TTYtter - command-line twitter client
@@ -147,10 +139,10 @@ plowshare
 
 
 ========================================================================================
-                                        WEBSITES
+                                      ##   WEBSITES
 ========================================================================================
 
-Bash Hackers Wiki - http://wiki.bash-hackers.org/start
+Bash Hackers Wiki - http://wiki.bash-hackers.org/start  
 Wiki completely devoted to hacking bash
 
 DotShare.it - http://dotshare.it
