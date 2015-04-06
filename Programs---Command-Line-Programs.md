@@ -1,17 +1,17 @@
+                  ### BEGINUX
+              ## List of Linux Links
 
 
-### SOURCES & IDEAS
-## SOURCES & IDEAS
-# SOURCES & IDEAS
 
+### SOURCES & IDEAS  
 
-Arch Wiki List of Linux Programs
+Arch Wiki List of Linux Programs  
 https://wiki.archlinux.org/index.php/list_of_applications
-
+  
 ytree - A file manager for terminalsntfs
-
+  
 microdc2 - command-line based Direct Connect client
-
+  
 xxxterm - browser of some sort
 
 goldendict - feature-rich dictionary program
