@@ -3,137 +3,17 @@
 Arch Wiki List of Linux Programs  
 https://wiki.archlinux.org/index.php/list_of_applications
   
-ytree - A file manager for terminalsntfs
-  
-microdc2 - command-line based Direct Connect client
-  
-xxxterm - browser of some sort
-
-goldendict - feature-rich dictionary program
-
-gt5 - alternative to du command
-
-AES Crypt - Encryption Program
-
-Aptly - Debian Package Utility
-
-eCryptFS - http://xmodulo.com/encrypt-files-directories-ecryptfs-linux.html
-
-GNU/Linux Command-Line Tools Summary  
-http://linux.about.com/od/lts_guide/a/gdelts_idx.htm
-
-Xmodolo posts tagged with 'CLI'  
-http://xmodulo.com/tag/cli/page/4
-
-Better Alternatives to Basic Command-Line Utilities  
-http://xmodulo.com/better-alternatives-basic-command-line-utilities.html
-
-Wikipedia: List of PDF Software  
-https://en.wikipedia.org/wiki/List_of_PDF_software
-
-Wikipedia: Category - Unix Shells  
-http://en.wikipedia.org/wiki/Category:Unix_shells
-
-AlternativeTo.net 'Command-Line-Interface' tag  
-http://alternativeto.net/tag/command-line-interface/
-
-Web Upd8 - Posts tagged with 'CLI'  
-http://www.webupd8.org/search/label/cli?&max-results=8
-
-Search Software Manager for: curses, ncurses, cli, command line, command-line, interface
-shell, bash, 
-
-Wikipedia: Software that uses Ncurses  
-http://en.wikipedia.org/wiki/Category:Software_that_uses_ncurses
-
-Wikipedia: Category - Command-line Software  
-http://en.wikipedia.org/wiki/Category:Command-line_software
-
-Arch Wiki's list of Linux Audio Players:  
-https://wiki.archlinux.org/index.php/List_of_applications/Multimedia#Audio_players
-
 Arch Wiki - Lists of Applications  
 https://wiki.archlinux.org/index.php/Special:Search/List_of_applications/
 
 Cool, but obscure Unix tools  
 http://kkovacs.eu/cool-but-obscure-unix-tools
 
-Marc Lehmann's Improved Root-Tail  
-http://oldhome.schmorp.de/marc/root-tail.html
-
-Configuring Xterm  
-https://unix4lyfe.org/xterm/ https://unix4lyfe.org/xterm/
-
-Google Search: Basic Linux Command Line Tools  
-https://www.google.com/search?biw=1280&bih=861&q=basic+linux+command+line+tools
-
-Favorite Minimalist File Managers  
-http://linux.sys-con.com/node/32776
-
-Forum Thread about Text-to-Speech (Several CLI options mentioned)  
-http://ubuntuforums.org/showthread.php?t=2111436
-
-Forum Thread about Text-to-Speech (Part 2 - More focused on GUI but might yield some 
-info about CLI options)  
-http://ubuntuforums.org/showthread.php?t=2173822&p=12785866#post12785866
-
-Access Popular Search Engines from CLI (AWESOME-LOOKING ARTICLE)  
-http://xmodulo.com/access-popular-search-engines-command-line-linux.html
-
-Working with PDFs using command-line tools:  
-http://williamjturkel.net/2013/08/24/working-with-pdfs-using-command-line-tools-in-linux/
-
-Make simple gui scripts with Zenity:  
-http://www.howtogeek.com/107537/how-to-make-simple-graphical-shell-scripts-with-zenity-on-linux/
-
-Newt Wiki (Similar to Zenity:  
-http://en.wikipedia.org/wiki/Newt_%28programming_library%29
-
-Dialog Wiki (Similar to Zenity:  
-http://en.wikipedia.org/wiki/Dialog_%28software%29
-
-Google Search: man page pdf troff  
-https://www.google.com/search?q=man+page+pdf+troff&hl=en
-
 List of GNU Packages:  
 http://en.wikipedia.org/wiki/List_of_GNU_packages
 
 List of Network Monitoring Tools with CLI  
 http://xmodulo.com/useful-command-line-network-monitors-linux.html
-
-
-
-## PROGRAMS TO RESEARCH/ADD  
-
-
-ExifTool - Exif tool for images/pdf files  
-dtach  
-screen  
-dict  
-wkhtmltopdf  
-abook  
-addressbook (Emacs)  
-atool (aka Archive Manager)  
-pinfo - An alternative to 'man'  
-htop - An alternative to 'top'  
-ncmpcpp - Curses-based music player  
-root-tail  
-aspell - Command-line spell checker - http://www.aspell.net  
-mailx  
-apt-fast (Speeds up apt-get downloads. Uses Aria2 or Axel as download accelerators.)  
-Axel - Multi-thread downloader  
-Aria2 - Multi-thread downloader
-Facy - https://github.com/huydx/facy (Command-line interface tto display facebook streams)
-TTYtter - command-line twitter client
-Rainbow Stream - command-line twitter client
-finch - command-line alternative to Pidgin
-rsync - Command-line sync tool
- atop, dmidecode, ethtool, nproc, iptraf, ioping, vnstat, uprecords
-advcopy (advanced copy)
-the silver surfer
-htop
-plowshare
-
 
 
 ## WEBSITES  
@@ -173,11 +53,11 @@ QTerminal -
 
 ## ALTERNATES FOR BUILTIN PROGRAMS      
 
-dog - http://manpages.ubuntu.com/manpages/gutsy/man1/dog.1.html  
+**dog** - http://manpages.ubuntu.com/manpages/gutsy/man1/dog.1.html  
 dog was created to serve as an alternative to the 'cat' command, albeit with more 
 advanced features.
 
-gcp - http://wiki.goffi.org/wiki/Gcp/en  
+**gcp** - http://wiki.goffi.org/wiki/Gcp/en  
 gcp seeks to serve as an alternative to the cp command, albeit with more advanced 
 features. gcp features include a progress bar to indicate progress of the copy 
 operation, continuous copying on error,  transfer lists management: you can save a list 
@@ -185,23 +65,23 @@ of files you copied and copy them again later from that list (useful for example
 copying several times the same tracks to multiple friends). gcp has a command-line 
 interface similar to that of cp.
 
-pycp/pymv - https://github.com/yannicklm/pycp  
+**pycp/pymv** - https://github.com/yannicklm/pycp  
 pycp and pymv serve as alternatives to the cp and mv commands, albeit with a progress
 bar added, written in Python
 
-vcp - http://lynix.github.io/vcp/ | https://github.com/lynix/vcp  
+**vcp** - http://lynix.github.io/vcp/ | https://github.com/lynix/vcp  
 vcp is intended to be a (limited) replacement for cp, providing additional features like 
 visual progress information and error handling.
 
 ## TERMINAL CUSTOMIZATION  
 
-Command Line Progress Bar - http://clpbar.sourceforge.net/  
+**Command Line Progress Bar** - http://clpbar.sourceforge.net/  
 Bar is a simple tool to copy a stream of data and print a display for the user on stderr 
 showing (a) the amount of data passed, (b) the throughput of the data transfer, and (c) 
 the transfer time, or, if the total size of the data stream is known, the estimated time 
 remaining, what percentage of the data transfer has been completed, and a progress bar.
 
-pv - http://www.ivarch.com/programs/pv.shtml  
+**pv** - http://www.ivarch.com/programs/pv.shtml  
 pv (short for pipe viewer) is a terminal-based tool for monitoring the progress of data 
 through a pipeline. It can be inserted into any normal pipeline between two processes to 
 give a visual indication of how quickly data is passing through, how long it has taken, 
@@ -209,7 +89,7 @@ how near to completion it is, and an estimate of how long it will be until compl
 Additional support is available for multiple instances working in tandem, to given a 
 visual indicator of relative throughput in a complex pipeline
 
-powerline - https://github.com/powerline/powerline | https://github.com/powerline/powerline  
+**powerline** - https://github.com/powerline/powerline | https://github.com/powerline/powerline  
 Powerline is a statusline plugin for vim, and provides statuslines and prompts for several 
 other applications, including zsh, bash, tmux, IPython, Awesome and Qtile.
 
