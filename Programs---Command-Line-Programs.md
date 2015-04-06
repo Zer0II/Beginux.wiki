@@ -1,7 +1,5 @@
-### BEGINUX  
-## BEGINUX
-# BEGINUX
-## List of Linux Links  
+# BEGINUX  
+### List of Linux Links  
 
 
 
@@ -109,9 +107,9 @@ List of Network Monitoring Tools with CLI
 http://xmodulo.com/useful-command-line-network-monitors-linux.html
 
 
-========================================================================================
-                                 ##  PROGRAMS TO RESEARCH/ADD
-========================================================================================
+
+## PROGRAMS TO RESEARCH/ADD  
+
 
 ExifTool - Exif tool for images/pdf files  
 dtach  
@@ -142,9 +140,9 @@ htop
 plowshare
 
 
-========================================================================================
-                                      ##   WEBSITES
-========================================================================================
+
+## WEBSITES  
+
 
 Bash Hackers Wiki - http://wiki.bash-hackers.org/start  
 Wiki completely devoted to hacking bash
