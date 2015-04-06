@@ -1,8 +1,3 @@
-# BEGINUX  
-**List of Linux Links** 
-
-
-
 ### SOURCES & IDEAS  
 
 Arch Wiki List of Linux Programs  
@@ -153,18 +148,17 @@ midnight commander, irssi, weechat, pypanel, xmonad, conky etc.
 
 
 
-========================================================================================
-				     IRC CHANNELS
-========================================================================================
+
+## IRC CHANNELS
+
 
 Bash Channel on Freenode - irc://irc.freenode.net#bash or irc://#bash@irc.freenode.net
 
 Zsh IRC Channel - irc://irc.freenode.net#zsh or irc://#zsh@irc.freenode.net/
 
 
-========================================================================================
-                                    ALTERNATE SHELLS 
-========================================================================================
+
+## ALTERNATE SHELLS 
 
 Zsh - 
 
@@ -176,9 +170,8 @@ plugins, themes, and a few things that make you shout “Oh My ZSH!”
 QTerminal - 
 
 
-========================================================================================
-                              ALTERNATES FOR BUILTIN PROGRAMS      
-========================================================================================
+
+## ALTERNATES FOR BUILTIN PROGRAMS      
 
 dog - http://manpages.ubuntu.com/manpages/gutsy/man1/dog.1.html  
 dog was created to serve as an alternative to the 'cat' command, albeit with more 
@@ -192,22 +185,15 @@ of files you copied and copy them again later from that list (useful for example
 copying several times the same tracks to multiple friends). gcp has a command-line 
 interface similar to that of cp.
 
-
 pycp/pymv - https://github.com/yannicklm/pycp  
 pycp and pymv serve as alternatives to the cp and mv commands, albeit with a progress
 bar added, written in Python
-
 
 vcp - http://lynix.github.io/vcp/ | https://github.com/lynix/vcp  
 vcp is intended to be a (limited) replacement for cp, providing additional features like 
 visual progress information and error handling.
 
-
-
-========================================================================================
-                                 TERMINAL CUSTOMIZATION
-========================================================================================
-
+## TERMINAL CUSTOMIZATION  
 
 Command Line Progress Bar - http://clpbar.sourceforge.net/  
 Bar is a simple tool to copy a stream of data and print a display for the user on stderr 
