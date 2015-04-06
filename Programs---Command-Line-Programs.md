@@ -174,21 +174,23 @@ Zsh IRC Channel - irc://irc.freenode.net#zsh or irc://#zsh@irc.freenode.net/
 
 Zsh - 
 
-Oh My Zsh - http://ohmyz.sh/
+Oh My Zsh - http://ohmyz.sh/  
 Oh-My-Zsh is an open source, community-driven framework for managing your ZSH
 configuration. It comes bundled with a ton of helpful functions, helpers, 
 plugins, themes, and a few things that make you shout “Oh My ZSH!”
 
 QTerminal - 
+
+
 ========================================================================================
                               ALTERNATES FOR BUILTIN PROGRAMS      
 ========================================================================================
 
-dog - http://manpages.ubuntu.com/manpages/gutsy/man1/dog.1.html
+dog - http://manpages.ubuntu.com/manpages/gutsy/man1/dog.1.html  
 dog was created to serve as an alternative to the 'cat' command, albeit with more 
 advanced features.
 
-gcp - http://wiki.goffi.org/wiki/Gcp/en
+gcp - http://wiki.goffi.org/wiki/Gcp/en  
 gcp seeks to serve as an alternative to the cp command, albeit with more advanced 
 features. gcp features include a progress bar to indicate progress of the copy 
 operation, continuous copying on error,  transfer lists management: you can save a list 
@@ -197,29 +199,29 @@ copying several times the same tracks to multiple friends). gcp has a command-li
 interface similar to that of cp.
 
 
-pycp/pymv - https://github.com/yannicklm/pycp
+pycp/pymv - https://github.com/yannicklm/pycp  
 pycp and pymv serve as alternatives to the cp and mv commands, albeit with a progress
 bar added, written in Python
 
 
-vcp - http://lynix.github.io/vcp/ | https://github.com/lynix/vcp
+vcp - http://lynix.github.io/vcp/ | https://github.com/lynix/vcp  
 vcp is intended to be a (limited) replacement for cp, providing additional features like 
 visual progress information and error handling.
 
 
 
 ========================================================================================
-                                 #TERMINAL #CUSTOMIZATION
+                                 TERMINAL CUSTOMIZATION
 ========================================================================================
 
 
-Command Line Progress Bar - http://clpbar.sourceforge.net/
+Command Line Progress Bar - http://clpbar.sourceforge.net/  
 Bar is a simple tool to copy a stream of data and print a display for the user on stderr 
 showing (a) the amount of data passed, (b) the throughput of the data transfer, and (c) 
 the transfer time, or, if the total size of the data stream is known, the estimated time 
 remaining, what percentage of the data transfer has been completed, and a progress bar.
 
-pv - http://www.ivarch.com/programs/pv.shtml
+pv - http://www.ivarch.com/programs/pv.shtml  
 pv (short for pipe viewer) is a terminal-based tool for monitoring the progress of data 
 through a pipeline. It can be inserted into any normal pipeline between two processes to 
 give a visual indication of how quickly data is passing through, how long it has taken, 
@@ -227,7 +229,7 @@ how near to completion it is, and an estimate of how long it will be until compl
 Additional support is available for multiple instances working in tandem, to given a 
 visual indicator of relative throughput in a complex pipeline
 
-powerline - https://github.com/powerline/powerline | https://github.com/powerline/powerline
+powerline - https://github.com/powerline/powerline | https://github.com/powerline/powerline  
 Powerline is a statusline plugin for vim, and provides statuslines and prompts for several 
 other applications, including zsh, bash, tmux, IPython, Awesome and Qtile.
 
@@ -236,7 +238,7 @@ other applications, including zsh, bash, tmux, IPython, Awesome and Qtile.
  ===========================
 
 alsi - 
-Displays logo and other information about system in the command line
+Displays logo and other information about system in the command line  
 More Info - http://trizenx.blogspot.com.au/2012/08/alsi.html
 
 linuxlogo - 
